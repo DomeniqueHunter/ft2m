@@ -1,0 +1,52 @@
+body {
+    font-family: sans-serif;
+    background: #f4f6f8;
+    padding: 40px;
+}
+
+.card {
+    max-width: 420px;
+    margin: auto;
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 16px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.error {
+    margin-top: 20px;
+    color: #b00020;
+    text-align: center;
+}
